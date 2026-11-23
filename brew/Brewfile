@@ -158,7 +158,7 @@ cask "alfred"
 cask "appcleaner"
 # Securely stores and accesses AWS credentials in a development environment
 cask "aws-vault-binary"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # Terminal-based AI coding assistant
 cask "claude-code@latest"
@@ -247,7 +247,6 @@ vscode "vscjava.vscode-java-dependency"
 vscode "vscjava.vscode-java-pack"
 vscode "vscjava.vscode-java-test"
 vscode "vscjava.vscode-maven"
-go "github.com/avito-tech/go-mutesting/cmd/go-mutesting"
 uv "claude-monitor"
 uv "graphifyy"
 npm "@cyclonedx/cdxgen"
