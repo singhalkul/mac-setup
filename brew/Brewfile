@@ -150,6 +150,8 @@ brew "alajmo/mani/mani"
 brew "flamingock/tap/flamingock"
 # Terraform
 brew "hashicorp/tap/terraform"
+# Vault
+brew "hashicorp/tap/vault"
 # High-performance, schema-free, document-oriented database
 brew "mongodb/brew/mongodb-community"
 # Application launcher and productivity software
@@ -166,8 +168,11 @@ cask "claude-code@latest"
 cask "clipy"
 # Web browser
 cask "firefox"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Font of status line separators and symbols for Powerline
 cask "font-powerline-symbols"
 # Web browser
 cask "google-chrome"
