@@ -154,6 +154,8 @@ brew "hashicorp/tap/terraform"
 brew "hashicorp/tap/vault"
 # High-performance, schema-free, document-oriented database
 brew "mongodb/brew/mongodb-community"
+# Password manager that keeps all passwords secure behind one password
+cask "1password"
 # Application launcher and productivity software
 cask "alfred"
 # Application uninstaller
