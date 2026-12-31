@@ -168,6 +168,8 @@ cask "bitwarden"
 cask "claude-code@latest"
 # Clipboard extension app
 cask "clipy"
+# Ghostty-based terminal with vertical tabs and notifications for AI coding agents
+cask "cmux"
 # Web browser
 cask "firefox"
 # Monospaced coding typeface with ligatures for programming operators
@@ -202,6 +204,8 @@ cask "oracle-jdk"
 cask "postman"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
+# Plugin for AWS CLI to start and end sessions that connect to managed instances
+cask "session-manager-plugin"
 # Team communication and collaboration software
 cask "slack"
 # Displays all open files and sockets in use by all running processes
